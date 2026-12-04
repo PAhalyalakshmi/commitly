@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+**/__pycache__/
+*.py[cod]
+**/.venv/
+
+frontend/node_modules/
+frontend/dist/
+frontend/android/.gradle/
+frontend/android/**/build/
+frontend/ios/Pods/
+frontend/ios/build/
+
+backend/uploads/*
+!backend/uploads/.gitkeep

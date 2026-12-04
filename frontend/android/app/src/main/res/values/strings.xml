@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Commitly</string>
+    <string name="title_activity_main">Commitly</string>
+    <string name="package_name">com.commitly.app</string>
+    <string name="custom_url_scheme">com.commitly.app</string>
+</resources>

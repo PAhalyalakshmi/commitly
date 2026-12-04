@@ -1,0 +1,10 @@
+{
+  "appId": "com.commitly.app",
+  "appName": "Commitly",
+  "webDir": "dist",
+  "plugins": {
+    "LocalNotifications": {
+      "presentationOptions": ["sound", "banner", "list"]
+    }
+  }
+}
